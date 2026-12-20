@@ -1,1 +1,2 @@
-Data Analytics hndwritten notes
+Handwritten notes from the Data analytics academy
+
